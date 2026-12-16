@@ -24,16 +24,16 @@ This package is a Python equivalent of an R package `OmnipathR`_ for accessing w
     :target: https://pepy.tech/project/omnipath
     :alt: Downloads
 
-.. |CI| image:: https://img.shields.io/github/actions/workflow/status/saezlab/omnipath/ci.yml?branch=master
-    :target: https://github.com/saezlab/omnipath/actions?query=workflow:CI
+.. |CI| image:: https://img.shields.io/github/actions/workflow/status/saezlab/omnipath-client-stable/ci.yml?branch=main
+    :target: https://github.com/saezlab/omnipath-client-stable/actions?query=workflow:CI
     :alt: CI
 
 .. |Docs|  image:: https://img.shields.io/readthedocs/omnipath
     :target: https://omnipath.readthedocs.io/en/latest
     :alt: Documentation
 
-.. |Coverage| image:: https://codecov.io/gh/saezlab/omnipath/branch/master/graph/badge.svg
-    :target: https://codecov.io/gh/saezlab/omnipath
+.. |Coverage| image:: https://codecov.io/gh/saezlab/omnipath-client-stable/branch/main/graph/badge.svg
+    :target: https://codecov.io/gh/saezlab/omnipath-client-stable
     :alt: Coverage
 
 .. _Saezlab : https://saezlab.org/

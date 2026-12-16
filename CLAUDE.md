@@ -7,7 +7,7 @@
 **Authors:** Michal Klein (original developer), Dénes Türei (maintainer)
 **License:** MIT
 **Version:** 1.0.6
-**Repository:** https://github.com/saezlab/omnipath
+**Repository:** https://github.com/saezlab/omnipath-client-stable
 
 ## Build & Run
 

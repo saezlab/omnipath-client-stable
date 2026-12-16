@@ -187,8 +187,8 @@ dev = [
 [project.urls]
 Homepage = "https://omnipathdb.org/"
 Documentation = "https://omnipath.readthedocs.io/"
-Repository = "https://github.com/saezlab/omnipath"
-Issues = "https://github.com/saezlab/omnipath/issues"
+Repository = "https://github.com/saezlab/omnipath-client-stable"
+Issues = "https://github.com/saezlab/omnipath-client-stable/issues"
 
 [tool.isort]
 from_first = true

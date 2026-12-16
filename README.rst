@@ -68,12 +68,12 @@ certain (not all) annotations of the proteins.
     :target: https://pepy.tech/project/omnipath
     :alt: Downloads
 
-.. |CI| image:: https://img.shields.io/github/actions/workflow/status/saezlab/omnipath/ci.yml?branch=master
-    :target: https://github.com/saezlab/omnipath/actions?query=workflow:CI
+.. |CI| image:: https://img.shields.io/github/actions/workflow/status/saezlab/omnipath-client-stable/ci.yml?branch=main
+    :target: https://github.com/saezlab/omnipath-client-stable/actions?query=workflow:CI
     :alt: CI
 
-.. |Coverage| image:: https://codecov.io/gh/saezlab/omnipath/branch/master/graph/badge.svg
-    :target: https://codecov.io/gh/saezlab/omnipath
+.. |Coverage| image:: https://codecov.io/gh/saezlab/omnipath-client-stable/branch/main/graph/badge.svg
+    :target: https://codecov.io/gh/saezlab/omnipath-client-stable
     :alt: Coverage
 
 .. |Docs|  image:: https://img.shields.io/readthedocs/omnipath

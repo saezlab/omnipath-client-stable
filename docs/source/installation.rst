@@ -17,4 +17,4 @@ Development Version
 ~~~~~~~~~~~~~~~~~~~
 To stay up-to-date with the newest version, run::
 
-    pip install git+https://github.com/saezlab/omnipath
+    pip install git+https://github.com/saezlab/omnipath-client-stable
